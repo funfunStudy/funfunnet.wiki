@@ -8,8 +8,10 @@
 * 브랜칭 모델: master, develop, release, bugfix, hotfix
 * 코드리뷰: 디자인 리뷰(오프라인), 코드리뷰(2명 - 필요시, kevin or 성큼이님 중 한분 추가)
 * 개발 프로세스: ToDo, InProgress, Resolved, Reopen, Closed
+* 코딩 컨벤션: 
+ ** IntelliJ 기본 스타일 활용, 코드 정적분석 툴(checkstyle 등 검토)  
 * 마일스톤
-2.9 ~ 4.18: 개발환경 셋팅, 요구사항 구체화, Hello World Project, 화면 레이아웃 디자인, 프로세스 확립(코딩 컨벤션, 개발 프로세스)
+2.9 ~ 4.18: 개발환경 셋팅, 요구사항 구체화, Hello World Project, 화면 레이아웃 디자인
 
 ##Environment
 
