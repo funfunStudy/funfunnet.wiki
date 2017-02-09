@@ -1,6 +1,4 @@
 
-#Fun-Functional Programming Open Source Project
-
 ##Planning
 
 * 초기멤버: 백규, 명인, 형석, 재용
