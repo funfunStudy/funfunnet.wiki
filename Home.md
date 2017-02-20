@@ -27,7 +27,7 @@
 ##Stack
 
 * 개발 언어: 
-  * frontend: elem
+  * frontend: elm
   * backend: scala
 * 개발 프레임워크: Play! scala
 
