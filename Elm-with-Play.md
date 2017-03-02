@@ -7,3 +7,4 @@
 * https://www.slideshare.net/psug-paris/play-with-elm
 * https://www.youtube.com/watch?v=PpzQ5cY1gag
 * https://www.youtube.com/results?search_query=elm+with+play
+* https://www.pluralsight.com/courses/elm-getting-started
