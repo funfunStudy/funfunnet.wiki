@@ -48,5 +48,5 @@
 * 뻔뻔넷의 모든 컨텐츠 및 업로드된 글은 Hash Tag를 기반으로 검색하여 볼 수 있다.
 * 사용자는 뻔뻔넷에 로그인/로그아웃할 수 있다. (구글, 페이스북 연동)
 
-# 정리
+# 리서치 자료
 * [Elm with Paly (명인)](https://github.com/funfunStudy/funfunnet/wiki/elm-with-play)
