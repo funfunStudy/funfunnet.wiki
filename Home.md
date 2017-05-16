@@ -2,7 +2,6 @@
 ## Planning
 
 * 초기멤버: 백규, 명인, 형석, 재용
-* 담당: Backend(백규, 재용), Frontend(형석, 명인), Devops(재용, 명인), 안드로이드(추후협의) 
 * 프로젝트 이름: 뻔뻔넷
 * 비용처리: 월 회비 만원
 * 브랜칭 모델: master, develop, release, bugfix, hotfix
@@ -60,13 +59,6 @@
 * 검색기능 - 크롤링된 데이터를 Hash Tag, Keyword 기반으로 검색하는 기능 (ElasticSearch 등등 검색 라이브러리 고려)
 * API - Frontend에서 필요한 Rest API 제공
 * Slack 연동 - 크롤링되어 업데이트된 링크를 Slack에 알려주는 기능
-
-* 크롤링 프로세스
-![크롤링프로세스](/uploads/ee9c42dfc018f2011022281fe7e7835e/크롤링프로세스.jpg)
-* 화면요약
-![1차화면요약](/uploads/0d3a21e88b63de3d74c11aa2831aee8e/1차화면요약.jpg)
-
-
 
 # 리서치 자료
 * [Elm with Paly (명인)](https://github.com/funfunStudy/funfunnet/wiki/elm-with-play)
