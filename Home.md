@@ -20,8 +20,8 @@
 ## Environment
 
 * 클라우드: AWS
-* 프로젝트 관리: GitLab (필요시 별도의 툴 사용)
-* 소스코드 저장소: GitLab
+* 프로젝트 관리: GitHub
+* 소스코드 저장소: GitHub
 * CI: GitLab CI
 * 개발 의존성 관리: 추가 필요한 시점에 적용
 * 문서 관리: GitLab
