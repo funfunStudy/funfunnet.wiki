@@ -24,7 +24,7 @@
 * 소스코드 저장소: GitHub
 * CI: GitLab CI
 * 개발 의존성 관리: 추가 필요한 시점에 적용
-* 문서 관리: GitLab
+* 문서 관리: GitHub
 
 ## Stack
 
