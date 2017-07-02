@@ -32,6 +32,7 @@
   - Request changes 는 merge 이전에 reviewer 와 함께 고민해서 결론을 내야 하는 feedback 을 의미한다.
 - **디자인 리뷰는 오프라인 or 행아웃으로 진행한다.**
 
-### Coding Style
+### 각 언어별 Coding Style
+#### Scala
 - [Databricks Scala Guide](https://github.com/databricks/scala-style-guide/blob/master/README-KO.md) 를 따른다.
 - 그 외 [scala style checker](http://www.scalastyle.org/) 에서 요구하는 사항을 따른다.
