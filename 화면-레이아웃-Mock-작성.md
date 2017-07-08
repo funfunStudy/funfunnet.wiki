@@ -1,6 +1,6 @@
 # 화면 레이아웃작성 
 
-![mock](https://drive.google.com/open?id=0Byp70FPnmOYfSE0xZHlpLTdRSTg)
+![mock](https://drive.google.com/file/d/0Byp70FPnmOYfSE0xZHlpLTdRSTg/view?usp=sharing)
 
 * 화면 최 상단에 HashTag 리스트가 존재합니다.
 * 검색 창이 존재합니다.
