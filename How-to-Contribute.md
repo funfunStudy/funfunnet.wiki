@@ -36,3 +36,7 @@
 #### Scala
 - [Databricks Scala Guide](https://github.com/databricks/scala-style-guide/blob/master/README-KO.md) 를 따른다.
 - 그 외 [scala style checker](http://www.scalastyle.org/) 에서 요구하는 사항을 따른다.
+
+#### Elm
+- [Elm 기본 가이드](http://elm-lang.org/docs/style-guide)
+- [ohanhi 가이드](https://github.com/ohanhi/elm-style-guide) 를 기본으로 합니다.
