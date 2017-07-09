@@ -63,3 +63,4 @@
 
 # 리서치 자료
 * [Elm with Paly (명인)](https://github.com/funfunStudy/funfunnet/wiki/elm-with-play)
+* [Play 리서치 (새미)](https://github.com/funfunStudy/funfunnet/wiki/Play)
