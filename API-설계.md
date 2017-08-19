@@ -1,0 +1,13 @@
+# 기본
+
+## Article
+| resources            | GET           | POST       | PUT          | DELETE    |
+| -------------------- |-------------| ----------:| ------------|----------|
+| articles             | 글 전체 가져오기  | 글 등록     | 글 업데이트(벌크) |전체 글 삭제  |
+| articles/{articleId} | id의 글 가져오기 |   Erro     | 글 업데이트     | id의 글 삭제 |
+
+## TAG
+| resources            | GET            | POST       | PUT            | DELETE    |
+| -------------------- |----------------| ----------:| ---------------|----------|
+| tags                 | tag목록 가져오기  | tag 등록     | tag 업데이트(벌크)|전체 tag 삭제  |
+| tags/{tagId}         | id의 tag 가져오기 |   Erro     | tag 업데이트     | id의 tag 삭제 |
