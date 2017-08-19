@@ -11,3 +11,9 @@
 | -------------------- |----------------| ----------:| ---------------|----------|
 | tags                 | tag목록 가져오기  | tag 등록     | tag 업데이트(벌크)|전체 tag 삭제  |
 | tags/{tagId}         | id의 tag 가져오기 |   Erro     | tag 업데이트     | id의 tag 삭제 |
+
+## 검색
+| resources            | GET |
+| ---------------------| ----|
+|/articles?q={word}    | word가 들어 있는 article 검색 |
+|/articles?tag={tag}   | tag가 들어 있는 article 검색 |
