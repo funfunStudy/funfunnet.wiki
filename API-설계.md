@@ -1,8 +1,6 @@
 # 기본
 * 기본 Uri는 {servicename}/{version}/{REST URL} 의 형식을 갖는다.
 
-출처: http://bcho.tistory.com/954 [조대협의 블로그]
-
 ## Article
 | resources            | GET           | POST       | PUT          | DELETE    |
 | -------------------- |-------------| ----------:| ------------|----------|
