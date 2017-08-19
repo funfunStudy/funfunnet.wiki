@@ -16,4 +16,6 @@
 | resources            | GET |
 | ---------------------| ----|
 |/articles?q={word}    | word가 들어 있는 article 검색 |
+|/articles?q={word}&offset=20&limit=10    | word가 들어 있는 article 검색 (20 번째 index부터 10개) |
 |/articles?tag={tag}   | tag가 들어 있는 article 검색 |
+|/articles?tag={tag}&offset=20&limit=10   | tag가 들어 있는 article 검색 (20 번째 index부터 10개) |
