@@ -20,3 +20,6 @@
 |/articles?q={word}&offset=20&limit=10    | word가 들어 있는 article 검색 (20 번째 index부터 10개) |
 |/articles?tag={tag}   | tag가 들어 있는 article 검색 |
 |/articles?tag={tag}&offset=20&limit=10   | tag가 들어 있는 article 검색 (20 번째 index부터 10개) |
+
+## 기타
+1.0에는 위의 api 만 구현 할 예정이며 추후에 필요하다면 추가로 개발 할 예정.
